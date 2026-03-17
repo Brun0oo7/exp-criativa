@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: url(../img/redbull.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+}
+.f1-header {
+    width: 100%;
+    background-color: #15151e;
+    background-size: 100px 100%;
+    padding: 15px 0;
+    border-bottom: 1px solid #e10600;
+}
+
+.header-container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.f1-logo {
+    height: 35px;
+    padding-top: 5px;
+}
+.fia-logo {
+    height: 35px;
+}
+.nav-menu ul {
+    display: flex;
+    gap: 60px;
+    list-style: none;
+}
+.nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: normal;
+    font-size: 20px;
+    transition: 0.3s;
+}
+.nav-menu a:hover {
+    color: #e10600;
+}
+.wrapper{
+    width: 450px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+    margin: auto;
+
+
+}
+.wrapper h1{
+    font-size: 36px;
+    text-align: center;
+
+}
+.wrapper h4{
+    font-weight: lighter;
+    text-align: center;
+    padding-top: 5px;
+
+}
+.wrapper .input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid  rgba(255, 255, 255, .2);
+    border-radius: 40px; 
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px; 
+}
+.input-box input::placeholder{
+    color: #ffffffd0;
+
+}
+.input-box i{
+    position: absolute;
+    right: 20px;
+    top:50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+
+}
+.fazer-login:link {
+  color: #e10600;
+}
+.fazer-login:visited {
+  color: #15151E;
+}
+.wrapper .remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+
+}
+.remember-forgot label input{
+    accent-color: #fff;
+    margin-right: 3px;
+}
+.remember-forgot a{
+    color: #fff;
+    text-decoration: none;
+}
+.remember-forgot a:hover{
+    text-decoration: underline;
+
+}
+.wrapper .btn{
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+
+.wrapper .register-link{
+    font-size: 14.5px;
+    text-align: center;
+    margin: 20px 0 15px;
+
+}
+.register-link p a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+
+}
+.register-link p a:hover{
+    text-decoration: underline;
+
+}
+
+.cadastro{
+    width: 420px;
+    height: 420px;;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+.cadastro h1{
+    font-size: 36px;
+    text-align: center;
+}
+.cadastro .input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+
+}
+.meu-select{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color:#fff;
+    background: transparent;
+    padding: 5px;
+    border-radius: 8px;
+}
+.meu-select option{
+
+    background: transparent;
+    color:#000000;
+}
